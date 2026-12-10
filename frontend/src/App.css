@@ -1,0 +1,21 @@
+/* Main application container */
+
+.app {
+  min-height: 100vh;
+  padding: 40px;
+}
+
+/* Main heading */
+
+.app h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* Introductory text */
+
+.app p {
+  font-size: 16px;
+  color: #64748b;
+}

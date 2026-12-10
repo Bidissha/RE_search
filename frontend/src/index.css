@@ -1,0 +1,48 @@
+/* Global reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Root settings */
+
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1e293b;
+  background-color: #f8fafc;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Body */
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* React root */
+
+#root {
+  min-height: 100vh;
+}
+
+/* Buttons and inputs */
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+/* Links */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
