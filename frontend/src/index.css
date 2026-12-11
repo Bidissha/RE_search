@@ -1,5 +1,4 @@
 /* Global reset */
-
 * {
   margin: 0;
   padding: 0;
@@ -7,7 +6,6 @@
 }
 
 /* Root settings */
-
 :root {
   font-family: Arial, Helvetica, sans-serif;
   color: #1e293b;
@@ -20,20 +18,17 @@
 }
 
 /* Body */
-
 body {
   min-width: 320px;
   min-height: 100vh;
 }
 
 /* React root */
-
 #root {
   min-height: 100vh;
 }
 
 /* Buttons and inputs */
-
 button,
 input,
 textarea {
@@ -41,7 +36,6 @@ textarea {
 }
 
 /* Links */
-
 a {
   text-decoration: none;
   color: inherit;
