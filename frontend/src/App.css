@@ -212,3 +212,35 @@
     font-size: 13px;
   }
 }
+
+/* Backend response */
+
+.search-result {
+  width: 100%;
+  max-width: 650px;
+  margin-top: 25px;
+  padding: 22px;
+  text-align: left;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+.search-result h3 {
+  margin-bottom: 14px;
+  color: #1e3a8a;
+  font-size: 18px;
+}
+
+.search-result p {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Disabled search button */
+
+.search-container button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
