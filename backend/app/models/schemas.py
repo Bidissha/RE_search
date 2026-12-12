@@ -9,7 +9,16 @@ class SearchRequest(BaseModel):
     )
 
 
+class PaperRecommendation(BaseModel):
+    title: str
+    summary: str
+    published_date: str
+    similarity: float
+
+
 class SearchResponse(BaseModel):
     status: str
     query: str
+    total_results: int
+    recommendations: list[PaperRecommendation]
     message: str
