@@ -20,8 +20,8 @@ The application will use machine learning and natural language processing to rec
 
 - `backend/` – Machine learning engine and API
 - `frontend/` – User interface
-- `docs/` – Project documentation
 
 ## Development Status
 
-Milestone 1: Project foundation and repository setup.
+MongoDB integration under process
+
